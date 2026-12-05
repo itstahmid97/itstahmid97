@@ -32,13 +32,7 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-
-<img src="https://streak-stats.demolab.com?user=itstahmid97&theme=dark&background=0d1117&ring=00BFFF&fire=00BFFF&currStreakNum=ffffff&currStreakLabel=00BFFF&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true&border_radius=12" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=itstahmid97&bg_color=0d1117&color=00BFFF&line=00BFFF&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" />
-
+  <img src="https://streak-stats.demolab.com?user=itstahmid97&theme=dark&background=0d1117&ring=00BFFF&fire=00BFFF&currStreakNum=ffffff&currStreakLabel=00BFFF&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true&border_radius=12" alt="GitHub Streak" />
 </div>
 
 ---
@@ -47,19 +41,23 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/itstahmid/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="35" width="45" alt="LinkedIn" />
   </a>
-  <a href="https://www.tahmidhasan.me/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-00BFFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:smtahmidh@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+  &nbsp;&nbsp;
   <a href="https://www.facebook.com/itstahmid/" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="35" width="45" alt="Facebook" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://www.instagram.com/nahid_xd_/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="35" width="45" alt="Instagram" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:smtahmidh@gmail.com">
+    <img src="https://img.icons8.com/color/48/gmail-new.png" height="35" width="35" alt="Gmail" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.tahmidhasan.me/" target="_blank">
+    <img src="https://img.icons8.com/color/48/domain.png" height="35" width="35" alt="Portfolio" />
   </a>
 </p>
 
